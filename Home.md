@@ -1,1 +1,1 @@
-Click the links (desktop) to the right to navigate the wiki.
+Click the links to the right (desktop) to navigate the wiki.
