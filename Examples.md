@@ -11,4 +11,4 @@ Names of items below are based off their translation key, shown when pressing F3
 | #animals_spawnable_on&*a | Any block with the tag `#animals_spawnable_on` AND that has the letter `a` in its name will be able to pass |
 | *oak&!*wood | Any item with `oak` in its name and that does NOT also have `wood` in its name will be able to pass |
 | enchanted_book&+mending | Any item that is both an enchanted book and that has mending will be able to pass |
-| +mending&+protection&+unbreaking | Only items with the mending, protection and unbreaking enchantments will be able to pass |
+| +mending&+protection_4&+unbreaking_3 | Only items with the mending, protection 4 and unbreaking 3 enchantments will be able to pass |
