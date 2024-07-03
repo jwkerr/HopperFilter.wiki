@@ -1,2 +1,3 @@
 - [Syntax](https://github.com/jwkerr/HopperFilter/wiki/Syntax)
+- [Examples](https://github.com/jwkerr/HopperFilter/wiki/Examples)
 - [Quirks](https://github.com/jwkerr/HopperFilter/wiki/Quirks)
