@@ -1,0 +1,14 @@
+Names of items below are based off their translation key, shown when pressing F3 + H and hovering over an item in game.
+
+| Pattern | Description |
+| - | - |
+| oak_log | Only items named `oak_log` will be able to pass |
+| ^oak | Only items starting with `oak` will be able to pass |
+| $log | Only items ending with `log` will be able to pass |
+| *wood | Any items with `wood` in it's name will be able to pass |
+| *wood,stone | Any item with `wood` in its name or an item named just `stone` will be able to pass |
+| #villager_plantable_seeds | Any item with the [tag](https://minecraft.wiki/Tag) `#villager_plantable_seeds` will be able to pass |
+| #animals_spawnable_on&*a | Any block with the tag `#animals_spawnable_on` AND that has the letter `a` in its name will be able to pass |
+| *oak&!*wood | Any item with `oak` in its name and that does NOT also have `wood` in its name will be able to pass |
+| enchanted_book&+mending | Any item that is both an enchanted book and that has mending will be able to pass |
+| +mending&+protection&+unbreaking | Only items with the mending, protection and unbreaking enchantments will be able to pass |
