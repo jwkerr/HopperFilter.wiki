@@ -13,3 +13,4 @@ Names of items below are based off their translation key, shown when pressing F3
 | splash_potion&~strength_2 | Any splash potion with strength 2 will be able to pass |
 | enchanted_book&+mending | Any item that is both an enchanted book and that has mending will be able to pass |
 | +mending&+protection_4&+unbreaking_3 | Only items with the mending, protection 4 and unbreaking 3 enchantments will be able to pass |
+| netherite_pickaxe&+efficiency_5&+unbreaking_3&+mending&+fortune_3\|+silk_touch | God pickaxes with fortune 3 OR silk touch will be able to pass |
