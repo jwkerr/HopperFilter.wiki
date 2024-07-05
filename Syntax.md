@@ -13,5 +13,5 @@
 | Character | Meaning |
 | - | - |
 | & | An `&` placed between patterns means all the patterns must be true |
-| \| | A `\|` placed between patterns means either pattern must be true |
+| \| | A `\|` placed between patterns means any of the patterns must be true |
 | ! | A pattern prefixed with `!` means only the opposite of that pattern can pass |
