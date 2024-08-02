@@ -8,6 +8,7 @@
 | # | A pattern prefixed with this indicates the item must have the specified tag |
 | ~ | A pattern prefixed with this indicates the item must have the specified potion effect |
 | + | A pattern prefixed with this indicates the item must have the specified enchantment |
+| = | A pattern prefixed with this means the item must be named the subsequent string, including renames |
 
 ## Boolean Operators
 | Character | Meaning |
